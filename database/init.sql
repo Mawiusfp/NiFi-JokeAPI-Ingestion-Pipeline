@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS misc_jokes (
+    id SERIAL PRIMARY KEY,
+    joke TEXT NOT NULL,
+    category VARCHAR(100),
+    joke_type VARCHAR(50),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

@@ -1,0 +1,37 @@
+[
+    {
+        "error": false,
+        "category": "Programming",
+        "type": "single",
+        "joke": "Your momma is so fat, you need to switch to NTFS to store a picture of her.",
+        "flags": {
+            "nsfw": false,
+            "religious": false,
+            "political": false,
+            "racist": false,
+            "sexist": false,
+            "explicit": false
+        },
+        "id": 54,
+        "safe": false,
+        "lang": "en"
+    },
+    {
+        "error": false,
+        "category": "Misc",
+        "type": "twopart",
+        "setup": "How do construction workers party?",
+        "delivery": "They raise the roof.",
+        "flags": {
+            "nsfw": false,
+            "religious": false,
+            "political": false,
+            "racist": false,
+            "sexist": false,
+            "explicit": false
+        },
+        "id": 216,
+        "safe": true,
+        "lang": "en"
+    }
+]
